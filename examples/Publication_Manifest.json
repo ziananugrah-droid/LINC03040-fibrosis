@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "inputs": [
+    {
+      "file": "Cell54_Bulk_Reconstruction.csv",
+      "sha256": "31a60fcb75bf9afe5c345035d59ba7440e0b7f51a06f71ab5b923914558f1cec"
+    },
+    {
+      "file": "Cell55_Bootstrap_From_Matrices.csv",
+      "sha256": "f35e473568dc8bb81e22dd7b2c372218c42d364a6c948eaa87313a6c8898d6c0"
+    },
+    {
+      "file": "Cell57_DE_Reconstruction_Audit.csv",
+      "sha256": "9ed70b38c9832cb426bc5036cbe72a2595d357b1cc14194c2a87c2cdeed827b4"
+    },
+    {
+      "file": "Cell62_OneShot_SingleCell_Report.json",
+      "sha256": "0beb66383ea53874c1f93c0806ce7baf42f2bdcb1fc7167bfe97699e1bb812db"
+    },
+    {
+      "file": "Integrated_Run_Report.json",
+      "sha256": "08cc43f41aeb1d8e11750f13e3bed2adc9fc96c6ed9c768cc61edfedd5a7ad89"
+    }
+  ],
+  "figures": [
+    "FigureA_Bulk_Association_CI.pdf",
+    "FigureA_Bulk_Association_CI.png",
+    "FigureB_F4_Exclusion.pdf",
+    "FigureB_F4_Exclusion.png",
+    "FigureC_Target_DE.pdf",
+    "FigureC_Target_DE.png",
+    "FigureD_Cell_Detection.pdf",
+    "FigureD_Cell_Detection.png"
+  ],
+  "tables": [
+    "Table_Atlas_Fisher.csv",
+    "Table_Bulk_Associations.csv",
+    "Table_Cholangiocyte_Donor_Level.csv",
+    "Table_Donor_Permutation.csv",
+    "Table_SingleCell_Detection.csv",
+    "Table_Target_Differential_Expression.csv"
+  ],
+  "scope": "Derived audit outputs grounded in processed-source matrices; no raw FASTQ, no de novo annotation, no other manuscript figures asserted automated.",
+  "limitations": [
+    "Fisher GSE124395 uses cells, not independent donors",
+    "Atlas biliary cluster labels from prior historical mapping",
+    "GSE136103 cell and donor annotations from processed metadata",
+    "Only LINC03040 DE concordance verified; genome-wide parity not tested",
+    "Comparisons in TPM and normalized counts are cohort-specific; not pooled"
+  ]
+}

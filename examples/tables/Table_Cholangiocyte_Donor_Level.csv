@@ -1,0 +1,11 @@
+liver,condition,total,positive,target_umi,detection_pct
+Cirrhotic1,Cirrhotic,1411,35,38,2.4805102763997167
+Cirrhotic2,Cirrhotic,596,18,21,3.0201342281879193
+Cirrhotic3,Cirrhotic,261,8,10,3.0651340996168583
+Cirrhotic4,Cirrhotic,16,0,0,0.0
+Cirrhotic5,Cirrhotic,0,0,0,
+Healthy1,Uninjured,163,7,9,4.294478527607362
+Healthy2,Uninjured,805,11,13,1.3664596273291925
+Healthy3,Uninjured,72,4,4,5.555555555555555
+Healthy4,Uninjured,43,1,1,2.3255813953488373
+Healthy5,Uninjured,2,0,0,0.0

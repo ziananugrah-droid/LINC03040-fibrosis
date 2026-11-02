@@ -1,0 +1,4 @@
+cohort,n,rho,bootstrap_ci_low,bootstrap_ci_high,seed,requested_draws,valid_draws,sample_order,method,historical_low,historical_high,delta_low,delta_high,ci_exact_match,primary_rho_match
+GSE135251,206,0.4359937758325665,0.3138158747781278,0.5429580284432791,20261103,5000,5000,source-matrix-aligned order (see loader),paired percentile bootstrap; fixed normalization,0.3138158747781278,0.5429580284432791,0.0,0.0,True,True
+GSE162694,112,0.2642269452091405,0.07688060192691872,0.43112552916449565,20261104,5000,5000,source-matrix-aligned order (see loader),paired percentile bootstrap; fixed normalization,0.0768806019269187,0.4311255291644956,1.3877787807814457e-17,5.551115123125783e-17,True,True
+GSE130970,78,0.431425633655581,0.21730698315484853,0.6046338788031758,20261102,5000,5000,source-matrix-aligned order (see loader),paired percentile bootstrap; fixed normalization,0.2173069831548485,0.6046338788031758,2.7755575615628914e-17,0.0,True,True

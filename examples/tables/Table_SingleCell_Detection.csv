@@ -1,0 +1,4 @@
+dataset,population,positive,total,scope
+GSE124395,"Biliary clusters 4,7,24,39",28,1022,cell-level; source-derived cluster mapping
+GSE124395,Other annotated clusters,1,9350,cell-level
+GSE136103,Cholangiocytes,84,3369,cell-level; published lineage annotation

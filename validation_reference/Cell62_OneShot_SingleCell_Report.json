@@ -1,0 +1,382 @@
+{
+  "scope": "Raw target-expression reconstruction joined to pre-existing cluster/lineage annotations; not original cell QC or annotation reproduction",
+  "datasets": {
+    "GSE124395": {
+      "target_row": "C6orf223",
+      "target_row_line": 6238,
+      "original_expression_cells": 12622,
+      "annotation_cells": 10372,
+      "unannotated_expression_cells_excluded": 2250,
+      "cluster_ids_assumed_biliary": [
+        4,
+        7,
+        24,
+        39
+      ],
+      "biliary_positive": 28,
+      "biliary_total": 1022,
+      "other_positive": 1,
+      "other_total": 9350,
+      "fisher_cell_level_odds_ratio": 263.3521126760563,
+      "fisher_cell_level_p": 1.2426154780534946e-27,
+      "historical_counts_match": true,
+      "note": "Atlas cluster mapping is a historical assumption; Fisher is CELL-level, not donor-level."
+    },
+    "GSE136103": {
+      "libraries": 20,
+      "raw_library_cells": 62210,
+      "raw_library_target_positive": 104,
+      "metadata_total": 58358,
+      "metadata_unique_keys": 58358,
+      "annotated_matched": 58358,
+      "metadata_unmatched": 0,
+      "metadata_unmatched_example": [],
+      "lineages": {
+        "MPs": {
+          "total": 9869,
+          "positive": 6,
+          "target_umi": 7
+        },
+        "Tcells": {
+          "total": 20201,
+          "positive": 0,
+          "target_umi": 0
+        },
+        "ILCs": {
+          "total": 11314,
+          "positive": 0,
+          "target_umi": 0
+        },
+        "Bcells": {
+          "total": 1729,
+          "positive": 0,
+          "target_umi": 0
+        },
+        "pDCs": {
+          "total": 285,
+          "positive": 1,
+          "target_umi": 1
+        },
+        "Plasma Bcells": {
+          "total": 890,
+          "positive": 0,
+          "target_umi": 0
+        },
+        "Mesenchyme": {
+          "total": 2208,
+          "positive": 2,
+          "target_umi": 2
+        },
+        "Hepatocytes": {
+          "total": 320,
+          "positive": 6,
+          "target_umi": 6
+        },
+        "Mast cells": {
+          "total": 70,
+          "positive": 0,
+          "target_umi": 0
+        },
+        "Endothelia": {
+          "total": 7995,
+          "positive": 1,
+          "target_umi": 1
+        },
+        "Cholangiocytes": {
+          "total": 3369,
+          "positive": 84,
+          "target_umi": 96
+        },
+        "Mesothelia": {
+          "total": 108,
+          "positive": 0,
+          "target_umi": 0
+        }
+      },
+      "cholangiocytes": {
+        "total": 3369,
+        "positive": 84,
+        "target_umi": 96
+      },
+      "historical_chol_count_match": true,
+      "donor_cholangiocyte_rows": [
+        {
+          "liver": "Cirrhotic1",
+          "condition": "Cirrhotic",
+          "total": 1411,
+          "positive": 35,
+          "target_umi": 38,
+          "detection_pct": 2.4805102763997167
+        },
+        {
+          "liver": "Cirrhotic2",
+          "condition": "Cirrhotic",
+          "total": 596,
+          "positive": 18,
+          "target_umi": 21,
+          "detection_pct": 3.0201342281879193
+        },
+        {
+          "liver": "Cirrhotic3",
+          "condition": "Cirrhotic",
+          "total": 261,
+          "positive": 8,
+          "target_umi": 10,
+          "detection_pct": 3.0651340996168583
+        },
+        {
+          "liver": "Cirrhotic4",
+          "condition": "Cirrhotic",
+          "total": 16,
+          "positive": 0,
+          "target_umi": 0,
+          "detection_pct": 0.0
+        },
+        {
+          "liver": "Cirrhotic5",
+          "condition": "Cirrhotic",
+          "total": 0,
+          "positive": 0,
+          "target_umi": 0,
+          "detection_pct": null
+        },
+        {
+          "liver": "Healthy1",
+          "condition": "Uninjured",
+          "total": 163,
+          "positive": 7,
+          "target_umi": 9,
+          "detection_pct": 4.294478527607362
+        },
+        {
+          "liver": "Healthy2",
+          "condition": "Uninjured",
+          "total": 805,
+          "positive": 11,
+          "target_umi": 13,
+          "detection_pct": 1.3664596273291925
+        },
+        {
+          "liver": "Healthy3",
+          "condition": "Uninjured",
+          "total": 72,
+          "positive": 4,
+          "target_umi": 4,
+          "detection_pct": 5.555555555555555
+        },
+        {
+          "liver": "Healthy4",
+          "condition": "Uninjured",
+          "total": 43,
+          "positive": 1,
+          "target_umi": 1,
+          "detection_pct": 2.3255813953488373
+        },
+        {
+          "liver": "Healthy5",
+          "condition": "Uninjured",
+          "total": 2,
+          "positive": 0,
+          "target_umi": 0,
+          "detection_pct": 0.0
+        }
+      ],
+      "donor_permutation": {
+        "observed_difference_percentage_points": -0.5669703701170659,
+        "permutations": 126,
+        "p_two_sided": 0.6587301587301587,
+        "historical_match": true
+      },
+      "library_summary": [
+        {
+          "source": "GSM4041150_healthy1_cd45+",
+          "raw_cells": 1863,
+          "raw_target_positive": 0,
+          "annotated_matched": 1731,
+          "annotated_positive": 0,
+          "annotated_umi": 0,
+          "raw_unannotated": 132
+        },
+        {
+          "source": "GSM4041151_healthy1_cd45-A",
+          "raw_cells": 1039,
+          "raw_target_positive": 1,
+          "annotated_matched": 833,
+          "annotated_positive": 1,
+          "annotated_umi": 1,
+          "raw_unannotated": 206
+        },
+        {
+          "source": "GSM4041152_healthy1_cd45-B",
+          "raw_cells": 478,
+          "raw_target_positive": 7,
+          "annotated_matched": 385,
+          "annotated_positive": 7,
+          "annotated_umi": 9,
+          "raw_unannotated": 93
+        },
+        {
+          "source": "GSM4041153_healthy2_cd45+",
+          "raw_cells": 6571,
+          "raw_target_positive": 0,
+          "annotated_matched": 6426,
+          "annotated_positive": 0,
+          "annotated_umi": 0,
+          "raw_unannotated": 145
+        },
+        {
+          "source": "GSM4041154_healthy2_cd45-",
+          "raw_cells": 4688,
+          "raw_target_positive": 12,
+          "annotated_matched": 4572,
+          "annotated_positive": 11,
+          "annotated_umi": 13,
+          "raw_unannotated": 116
+        },
+        {
+          "source": "GSM4041155_healthy3_cd45+",
+          "raw_cells": 3295,
+          "raw_target_positive": 2,
+          "annotated_matched": 3058,
+          "annotated_positive": 2,
+          "annotated_umi": 3,
+          "raw_unannotated": 237
+        },
+        {
+          "source": "GSM4041156_healthy3_cd45-A",
+          "raw_cells": 3230,
+          "raw_target_positive": 6,
+          "annotated_matched": 3003,
+          "annotated_positive": 6,
+          "annotated_umi": 6,
+          "raw_unannotated": 227
+        },
+        {
+          "source": "GSM4041157_healthy3_cd45-B",
+          "raw_cells": 1156,
+          "raw_target_positive": 3,
+          "annotated_matched": 1065,
+          "annotated_positive": 2,
+          "annotated_umi": 2,
+          "raw_unannotated": 91
+        },
+        {
+          "source": "GSM4041158_healthy4_cd45+",
+          "raw_cells": 4937,
+          "raw_target_positive": 1,
+          "annotated_matched": 4531,
+          "annotated_positive": 1,
+          "annotated_umi": 1,
+          "raw_unannotated": 406
+        },
+        {
+          "source": "GSM4041159_healthy4_cd45-",
+          "raw_cells": 3306,
+          "raw_target_positive": 1,
+          "annotated_matched": 3133,
+          "annotated_positive": 1,
+          "annotated_umi": 1,
+          "raw_unannotated": 173
+        },
+        {
+          "source": "GSM4041160_healthy5_cd45+",
+          "raw_cells": 5122,
+          "raw_target_positive": 0,
+          "annotated_matched": 4891,
+          "annotated_positive": 0,
+          "annotated_umi": 0,
+          "raw_unannotated": 231
+        },
+        {
+          "source": "GSM4041161_cirrhotic1_cd45+",
+          "raw_cells": 2380,
+          "raw_target_positive": 7,
+          "annotated_matched": 2145,
+          "annotated_positive": 6,
+          "annotated_umi": 6,
+          "raw_unannotated": 235
+        },
+        {
+          "source": "GSM4041162_cirrhotic1_cd45-A",
+          "raw_cells": 1686,
+          "raw_target_positive": 10,
+          "annotated_matched": 1557,
+          "annotated_positive": 10,
+          "annotated_umi": 12,
+          "raw_unannotated": 129
+        },
+        {
+          "source": "GSM4041163_cirrhotic1_cd45-B",
+          "raw_cells": 2046,
+          "raw_target_positive": 19,
+          "annotated_matched": 1855,
+          "annotated_positive": 19,
+          "annotated_umi": 20,
+          "raw_unannotated": 191
+        },
+        {
+          "source": "GSM4041164_cirrhotic2_cd45+",
+          "raw_cells": 3412,
+          "raw_target_positive": 13,
+          "annotated_matched": 3282,
+          "annotated_positive": 13,
+          "annotated_umi": 15,
+          "raw_unannotated": 130
+        },
+        {
+          "source": "GSM4041165_cirrhotic2_cd45-",
+          "raw_cells": 3673,
+          "raw_target_positive": 11,
+          "annotated_matched": 3459,
+          "annotated_positive": 11,
+          "annotated_umi": 12,
+          "raw_unannotated": 214
+        },
+        {
+          "source": "GSM4041166_cirrhotic3_cd45+",
+          "raw_cells": 1985,
+          "raw_target_positive": 6,
+          "annotated_matched": 1831,
+          "annotated_positive": 6,
+          "annotated_umi": 8,
+          "raw_unannotated": 154
+        },
+        {
+          "source": "GSM4041167_cirrhotic3_cd45-",
+          "raw_cells": 3602,
+          "raw_target_positive": 2,
+          "annotated_matched": 3415,
+          "annotated_positive": 2,
+          "annotated_umi": 2,
+          "raw_unannotated": 187
+        },
+        {
+          "source": "GSM4041168_cirrhotic4_cd45+",
+          "raw_cells": 4819,
+          "raw_target_positive": 3,
+          "annotated_matched": 4464,
+          "annotated_positive": 2,
+          "annotated_umi": 2,
+          "raw_unannotated": 355
+        },
+        {
+          "source": "GSM4041169_cirrhotic5_cd45+",
+          "raw_cells": 2922,
+          "raw_target_positive": 0,
+          "annotated_matched": 2722,
+          "annotated_positive": 0,
+          "annotated_umi": 0,
+          "raw_unannotated": 200
+        }
+      ],
+      "note": "Lineages and donor assignments are from existing processed metadata; not independent reannotation."
+    }
+  },
+  "checks": {
+    "atlas_28_1022_1_9350": true,
+    "cirrhosis_84_3369": true,
+    "metadata_all_58358_matched": true,
+    "donor_permutation": true
+  },
+  "status": "PASS"
+}
